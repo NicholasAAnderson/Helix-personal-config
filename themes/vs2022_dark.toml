@@ -1,0 +1,28 @@
+inherits = "dark_plus"
+
+"ui.background" = { fg = "text", bg = "background" }
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursorline.primary" = { bg = "current_line" }
+"ui.statusline" = { fg = "white", bg = "vs_blue" }
+
+"markup.heading" = { fg = "blue2", modifiers = ["bold"] }
+"markup.link.url" = { fg = "light_blue", underline = { style = "line" } }
+"markup.quote" = "dark_green"
+"markup.raw" = "orange"
+
+"variable.other.member" = "variable"
+"constant.numeric" = "pale_green"
+"punctuation.delimiter" = "text"
+
+[palette]
+background = "#1E1E1E"
+text = "#D4D4D4"
+current_line = "#2A2D2E"
+selection = "#264F78"
+vs_blue = "#007ACC"
+blue2 = "#569CD6"
+dark_green = "#57A64A"
+orange = "#D69D85"
+pale_green = "#B5CEA8"
+variable = "#9CDCFE"

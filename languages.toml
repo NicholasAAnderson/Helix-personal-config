@@ -1,0 +1,45 @@
+[[language]]
+name = "markdown"
+soft-wrap = { enable = true }
+
+[[language]]
+name = "csv"
+file-types = ["csv", "dsv"]
+grammar = "csv"
+
+[[language]]
+name = "json"
+grammar = "json"
+
+[[language]]
+name = "sql"
+grammar = "sql"
+
+[[language]]
+name = "toml"
+grammar = "toml"
+
+[[language]]
+name = "yaml"
+grammar = "yaml"
+
+[[language]]
+name = "text"
+scope = "text.plain"
+file-types = ["txt", "text"]
+
+[[language]]
+name = "c"
+grammar = "c"
+
+[[language]]
+name = "javascript"
+grammar = "javascript"
+
+[[language]]
+name = "typescript"
+grammar = "typescript"
+
+[[language]]
+name = "groovy"
+grammar = "groovy"
